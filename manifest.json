@@ -1,0 +1,10 @@
+{
+  "Name": "Adiar Festivais",
+  "Author": "Bella Swan",
+  "Version": "1.0.0",
+  "Description": "Adia festivais para o dia seguinte dentro do jogo.",
+  "UniqueID": "BellaSwan.AdiarFestivais",
+  "EntryDll": "AdiarFestivais.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
